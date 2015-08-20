@@ -1,4 +1,3 @@
-## Translating
 We have added many new strings to our language files and would like other developers to add to them before our release, editing is very simple and works like below:
     
     $lang['edit'] = 'Edit';
