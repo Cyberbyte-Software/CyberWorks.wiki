@@ -6,7 +6,7 @@ Install should be easy as just uploading the files to your webserver and out aut
 ##Supported Game Types
 ###Arma 3
 - [Altis Life RPG](http://altisliferpg.com/topic/11209-php-tool-cyberworks-altis-life-admin-panel/)
-- [Exile](http://www.exilemod.com) **(PLANNED)**
+- [Exile](http://www.exilemod.com) **(IN PROGRESS)**
 - [ArmA Life RPG](http://www.armaliferpg.com/) **(PLANNED)**
 - [Wastland](http://a3wasteland.com/) **(IN PROGRESS)**
 
